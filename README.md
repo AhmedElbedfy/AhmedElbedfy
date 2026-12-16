@@ -13,15 +13,15 @@ Intro:
 automates and troubleshoots multi-branch enterprise networks across Egypt and KSA.`,
 
 WhatIDo:
-`FortiGate policy management, IPsec / SSL VPN design, SD-WAN and VPN failover,
-WPA3 wireless hardening, least-privilege policies for PoS systems, and branch firewall rollouts.`,
+`FortiGate policies and security profiles for about 70 firewalls, IPsec / SSL VPN and native VPN failover,
+DMZ and strict-zone segmentation, HA, WPA3 Enterprise Wi-Fi, least-privilege PoS policies and branch rollouts.`,
 
 Automation:
-`I like to script the boring parts away: Python and SSH tools for bulk FortiGate changes,
-config cloning across branches, and small web apps that help my team work faster.`,
+`I like to script the boring parts away: a FortiGate status app, a branch config cloner,
+a script console, and other small tools that help my team work faster.`,
 
 Certifications:
-`ISC2 Certified in Cybersecurity (CC) | Fortinet NSE 1 to NSE 5 | FortiGate 7.4 Operator`,
+`ISC2 Certified in Cybersecurity (CC) | Fortinet Certified Associate (FCA) | FortiGate 7.4 Operator`,
 
 CurrentlyLearning:
 `CCNA 200-301, centralized logging with Wazuh (SIEM), Python automation and cloud.`,
