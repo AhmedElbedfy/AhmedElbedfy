@@ -1,82 +1,148 @@
-# hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="45px"/>
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&random=false&width=520&lines=Meet+Ahmed+Khaled+%F0%9F%9B%A1%EF%B8%8F;Network+Security+Engineer;FortiGate+%7C+VPN+%7C+SD-WAN+%7C+Automation)](https://git.io/typing-svg)
+# Hey, I'm Ahmed Khaled <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"/>
 
-```javascript
-const life = {
+**Network Security Engineer · FortiGate Specialist**
+Cairo, Egypt 🇪🇬
 
-Meet:
-`Network Security Engineer & Administrator @ Abdullah Al-Othaim Markets 🛡️ | FortiGate | Always Learning`,
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=560&lines=I+keep+networks+secure+and+running+%F0%9F%9B%A1%EF%B8%8F;FortiGate+%7C+IPsec+%2F+SSL+VPN+%7C+SD-WAN;Segmentation+%7C+WPA3+Enterprise+%7C+HA;Scripting+the+boring+parts+away+%E2%9A%99%EF%B8%8F)](https://git.io/typing-svg)
 
-Intro:
-`Hello, world! I'm Ahmed Khaled Elbedfy, a network security engineer who designs, secures,
-automates and troubleshoots multi-branch enterprise networks across two countries.`,
+[![Website](https://img.shields.io/badge/Website-1A1B27?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7)](https://ahmedelbedfy.github.io/me/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmedelbedfy/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed.khaled.hussain@gmail.com)
+<img src="https://komarev.com/ghpvc/?username=AhmedElbedfy&style=for-the-badge&color=7aa2f7&label=Profile+views" alt="Profile views"/>
 
-WhatIDo:
-`FortiGate policies and security profiles across a multi-site network, IPsec / SSL VPN and native VPN failover,
-DMZ and strict-zone segmentation, HA, WPA3 Enterprise Wi-Fi, least-privilege PoS policies and branch rollouts.`,
-
-Automation:
-`I like to script the boring parts away: a FortiGate status app, a branch config cloner,
-a script console, and other small tools that help my team work faster.`,
-
-Certifications:
-`ISC2 Certified in Cybersecurity (CC) | Fortinet Certified Associate (FCA) | FortiGate 7.4 Operator`,
-
-CurrentlyLearning:
-`CCNA 200-301, centralized logging with Wazuh (SIEM), Python automation and cloud.`,
-
-Background:
-`B.A. Economics, Helwan University | Udacity Front-End Web Development Nanodegree,
-so I still build web tools with React, HTML, CSS and JavaScript.`,
-
-AskMeAbout:
-`Firewalls, VPNs, network security, automation, and turning messy configs into clean ones.`,
-
-HowToReachMe: ["LinkedIn: linkedin.com/in/ahmedelbedfy", "✉️: ahmed.khaled.hussain@gmail.com"],
-};
-```
-
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmedelbedfy/)
-
-<img src="https://komarev.com/ghpvc/?username=AhmedElbedfy&style=flat-square&color=blue" alt="Profile views counter"/>
-
----
-<!-- Start Security and Network Stack -->
-
-### :shield: Security & Network Stack :
-
-![FortiGate](https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
-![FortiManager](https://img.shields.io/badge/FortiManager-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![IPsec VPN](https://img.shields.io/badge/IPsec%20%2F%20SSL%20VPN-2E3440?style=for-the-badge&logo=wireguard&logoColor=white)
-![SD-WAN](https://img.shields.io/badge/SD--WAN-005571?style=for-the-badge)
-![Wazuh](https://img.shields.io/badge/Wazuh-3595F9?style=for-the-badge)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![EVE-NG](https://img.shields.io/badge/EVE--NG-2B5797?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
-
-<!-- End Security and Network Stack -->
-
-### :hammer_and_wrench: Automation & Dev Tools :
-
-<div>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" title="python" alt="python" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" title="bash" alt="bash" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" title="javascript" alt="javascript" width="40" height="40"/>
-<img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" title="react" alt="react" width="40" height="40"/>
-<img src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-icon.svg" title="html" alt="html" width="40" height="40"/>
-<img src="https://www.vectorlogo.zone/logos/w3_css/w3_css-icon.svg" title="css" alt="css" width="40" height="40"/>
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" title="git" alt="git" width="40" height="40"/>
-<img src="https://www.vectorlogo.zone/logos/github/github-icon.svg" title="github" alt="github" width="40" height="40"/>
-<img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" title="vscode" alt="vscode" width="40" height="40"/>
 </div>
 
 ---
 
-### :fire: My Stats :
+## :bar_chart: GitHub Stats
 
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=AhmedElbedfy&theme=dark&background=000000)](https://git.io/streak-stats)
+<div align="center">
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedElbedfy&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmedElbedfy&theme=tokyonight&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&rank_icon=github" alt="Ahmed's GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedElbedfy&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Ahmed's most used languages" />
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AhmedElbedfy&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AhmedElbedfy&theme=tokyo-night&hide_border=true&area=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+
+</div>
+
+---
+
+## :shield: About Me
+
+```python
+class NetworkSecurityEngineer:
+    def __init__(self):
+        self.name = "Ahmed Khaled Elbedfy"
+        self.role = "Network Security Engineer @ Abdullah Al-Othaim Markets"
+        self.experience = "3+ years in IT infrastructure, 2 of them in network security"
+        self.network = "Large multi-branch retail network across two countries"
+
+        self.focus = [
+            "FortiGate policies, security profiles, IPS and HA",
+            "Site-to-site and remote access VPN (IPsec / SSL), SD-WAN",
+            "DMZ, strict zones and least-privilege access",
+            "WPA3 Enterprise Wi-Fi and guest isolation",
+            "Packet capture and Wireshark troubleshooting",
+        ]
+
+        self.currently_learning = ["CCNA 200-301", "Wazuh (SIEM)", "Python automation", "Cloud"]
+        self.background = "B.A. Economics -> Front-end dev -> IT support -> Network security"
+
+    def ask_me_about(self):
+        return "Firewalls, VPNs, automation, and turning messy configs into clean ones"
+```
+
+---
+
+## :trophy: Highlights
+
+**Firewall fleet & resilience**
+- Replaced end-of-life branch firewalls with newer FortiGate models and brought the fleet to a current FortiOS release
+- Deployed an HA cluster for a critical site and replaced a server-based failover service with native IPsec failover
+
+**Segmentation & least privilege**
+- Built a DMZ for published servers, a strict zone for sensitive servers and a separate call center network with QoS
+- Limited payment (PoS) systems to the cloud services they need and enforced role-based VPN access
+
+**Networks built from scratch**
+- Designed a new office network end to end: VLANs, routing, firewall policies, wireless and site-to-site IPsec VPN
+- Moved branch Wi-Fi to WPA3 Enterprise with separate staff, device and guest networks
+
+**Automation for the team**
+- Built a FortiGate status app (JavaScript / Electron), a Branch Config Cloner and a Script Console
+
+---
+
+## :scroll: Certifications
+
+<div align="center">
+
+| Issuer | Certification | Status |
+|:------:|---------------|:------:|
+| ISC2 | Certified in Cybersecurity (CC) | ✅ |
+| Fortinet | Fortinet Certified Associate in Cybersecurity (FCA) | ✅ |
+| Fortinet | FortiGate 7.4 Operator | ✅ |
+| Google | IT Support Professional Certificate | ✅ |
+| Cisco | CCNA 200-301 | 📚 Studying |
+
+</div>
+
+---
+
+## :hammer_and_wrench: Tech Stack
+
+<div align="center">
+
+**Security & Networking**
+
+<img src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
+<img src="https://img.shields.io/badge/FortiManager-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
+<img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/IPsec%20%2F%20SSL%20VPN-2E3440?style=for-the-badge&logo=wireguard&logoColor=white" />
+<img src="https://img.shields.io/badge/SD--WAN-005571?style=for-the-badge" />
+<img src="https://img.shields.io/badge/WPA3%20Enterprise-4B32C3?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Wazuh-3595F9?style=for-the-badge" />
+
+**Tools & Labs**
+
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/EVE--NG-2B5797?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
+<img src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" />
+
+**Automation & Web**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+
+</div>
+
+---
+
+## :rocket: Featured Projects
+
+| Project | What it is | Links |
+|---------|------------|-------|
+| **Personal site** | My work, projects, security notes and credentials | [Live](https://ahmedelbedfy.github.io/me/) · [Code](https://github.com/AhmedElbedfy/me) |
+| **Frontend Portfolio** | 50+ web projects from my front-end years, in one showcase | [Live](https://ahmedelbedfy.github.io/frontend-portfolio/) · [Code](https://github.com/AhmedElbedfy/frontend-portfolio) |
+| **3Ts and Activities** | Arabic guide that helps university students build 21st-century skills | [Live](https://ahmedelbedfy.github.io/3Ts-and-Activities---University-Student-Success-Guide/) · [Code](https://github.com/AhmedElbedfy/3Ts-and-Activities---University-Student-Success-Guide) |
+| **IT Sharks** | Site for a community connecting IT professionals and students in Egypt | [Live](https://ahmedelbedfy.github.io/it.sharks/) · [Code](https://github.com/AhmedElbedfy/it.sharks) |
+
+---
+
+<div align="center">
+
+<i>Always learning · Open to talk about network security and automation</i>
+
+</div>
