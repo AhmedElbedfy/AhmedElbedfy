@@ -25,8 +25,6 @@ Cairo, Egypt 🇪🇬
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AhmedElbedfy&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AhmedElbedfy&theme=tokyo-night&hide_border=true&area=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
-
 </div>
 
 ---
