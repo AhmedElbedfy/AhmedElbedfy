@@ -61,7 +61,7 @@ class NetworkSecurityEngineer:
 > About 10 years, a few class changes, and a lot of side quests along the way.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["📈 Economics<br/>B.A. · Helwan University<br/>2016 – 2020"]
     B["💻 Programming<br/>Front-end, React, Python<br/>50+ web projects"]
     C["🛠️ IT Support<br/>9 retail branches<br/>2023 – 2024"]
@@ -87,7 +87,7 @@ flowchart LR
 <details>
 <summary><b>🎮 Open the full career save file</b></summary>
 
-```bash
+```text
 $ git log --oneline --reverse career
 
 e1c0n00  init: B.A. Economics @ Helwan University (2016 – 2020) 📈
