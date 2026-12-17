@@ -56,6 +56,60 @@ class NetworkSecurityEngineer:
 
 ---
 
+## :world_map: How I Got Here
+
+> About 10 years, a few class changes, and a lot of side quests along the way.
+
+```mermaid
+flowchart LR
+    A["📈 Economics<br/>B.A. · Helwan University<br/>2016 – 2020"]
+    B["💻 Programming<br/>Front-end, React, Python<br/>50+ web projects"]
+    C["🛠️ IT Support<br/>9 retail branches<br/>2023 – 2024"]
+    D["🛡️ Network Security<br/>FortiGate · VPN · SD-WAN<br/>2024 – now"]
+    E["📚 Next level<br/>CCNA · Wazuh · Cloud"]
+    A -->|"supply & demand<br/>→ divs & flexbox"| B
+    B -->|"fixing other people's<br/>computers"| C
+    C -->|"why is the tunnel down?"| D
+    D -.->|"still loading..."| E
+
+    classDef econ fill:#F59E0B,stroke:#B45309,color:#1F2937
+    classDef code fill:#3B82F6,stroke:#1D4ED8,color:#FFFFFF
+    classDef it fill:#8B5CF6,stroke:#6D28D9,color:#FFFFFF
+    classDef sec fill:#DA291C,stroke:#991B1B,color:#FFFFFF
+    classDef next fill:#10B981,stroke:#047857,color:#FFFFFF
+    class A econ
+    class B code
+    class C it
+    class D sec
+    class E next
+```
+
+<details>
+<summary><b>🎮 Open the full career save file</b></summary>
+
+```bash
+$ git log --oneline --reverse career
+
+e1c0n00  init: B.A. Economics @ Helwan University (2016 – 2020) 📈
+c0de001  feat: first commits on GitHub (2019), the economist learns to code
+f12e3nd  feat: front-end side quest with Udacity, Meta and freeCodeCamp programs
+5ide0ps  chore: tried a bit of everything, courses across many different fields
+py7h0n1  feat: Python for Everybody, because automating is more fun than repeating
+17supp0  feat: IT Specialist @ Abdullah Al-Othaim Markets (Jun 2023), 9 branches
+f1x6070  perf: helped cut weekly open IT issues by 60%
+d0c5wr1  docs: part-time technical writer, white papers and IT docs (2024)
+fr33l4n  feat: freelance web developer on the side, React apps (2024 – 2025)
+5ec0001  feat!: switch branch to network security (Oct 2024) 🛡️
+f0r7163  feat: FortiGate 7.4 Operator + Fortinet FCA (Dec 2024)
+g00g1e1  feat: Google IT Support Professional Certificate (Jul 2025)
+15c2cc0  feat: ISC2 Certified in Cybersecurity (Aug 2025)
+cc9a200  wip: CCNA 200-301 (HEAD -> main) 📚
+```
+
+</details>
+
+---
+
 ## :trophy: Highlights
 
 **Firewall fleet & resilience**
