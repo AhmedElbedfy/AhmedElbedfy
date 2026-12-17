@@ -10,10 +10,10 @@ Meet:
 
 Intro:
 `Hello, world! I'm Ahmed Khaled Elbedfy, a network security engineer who designs, secures,
-automates and troubleshoots multi-branch enterprise networks across Egypt and KSA.`,
+automates and troubleshoots multi-branch enterprise networks across two countries.`,
 
 WhatIDo:
-`FortiGate policies and security profiles for about 70 firewalls, IPsec / SSL VPN and native VPN failover,
+`FortiGate policies and security profiles across a multi-site network, IPsec / SSL VPN and native VPN failover,
 DMZ and strict-zone segmentation, HA, WPA3 Enterprise Wi-Fi, least-privilege PoS policies and branch rollouts.`,
 
 Automation:
