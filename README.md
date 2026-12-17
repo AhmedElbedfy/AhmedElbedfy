@@ -2,7 +2,7 @@
 
 # Hey, I'm Ahmed Khaled <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"/>
 
-**Network Security Engineer · FortiGate Specialist**
+**Network Security Engineer · FortiGate Specialist**<br/>
 Cairo, Egypt 🇪🇬
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=560&lines=I+keep+networks+secure+and+running+%F0%9F%9B%A1%EF%B8%8F;FortiGate+%7C+IPsec+%2F+SSL+VPN+%7C+SD-WAN;Segmentation+%7C+WPA3+Enterprise+%7C+HA;Scripting+the+boring+parts+away+%E2%9A%99%EF%B8%8F)](https://git.io/typing-svg)
@@ -20,7 +20,7 @@ Cairo, Egypt 🇪🇬
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmedElbedfy&theme=tokyonight&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&rank_icon=github" alt="Ahmed's GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmedElbedfy&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&rank_icon=github" alt="Ahmed's GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedElbedfy&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Ahmed's most used languages" />
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AhmedElbedfy&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
