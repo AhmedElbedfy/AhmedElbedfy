@@ -16,14 +16,48 @@ Cairo, Egypt 🇪🇬
 
 ---
 
+## :rocket: Apps I Build
+
+Both are free and open source (GPL-3.0).
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://ahmedelbedfy.github.io/fanar/"><img src="./assets/fanar.png" width="100%" alt="Fanar's map: the main firewall and two branches are down in red, and 138 devices behind the firewall show as unreachable (made-up test data)" /></a>
+
+### Fanar · فنار
+
+**A light network monitor with a map you draw.** See what is down and get an alert on Telegram, Discord or email. Runs on one Windows PC, or as a team server on Windows, Linux or Docker.
+
+`Go` `JavaScript` `Docker`
+
+[Docs](https://ahmedelbedfy.github.io/fanar/) · [Download](https://github.com/AhmedElbedfy/fanar/releases/latest) · [Code](https://github.com/AhmedElbedfy/fanar)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://ahmedelbedfy.github.io/sahifa/"><img src="./assets/sahifa.png" width="100%" alt="Sahifa with six pictures added, the PDF settings and a live preview of the pages" /></a>
+
+### Sahifa · صحيفة
+
+**Images to PDF, right on your device.** Turn photos, scans and screenshots into one tidy PDF. Your images are never uploaded, and it works offline, in English and Arabic.
+
+`TypeScript` `Offline web app`
+
+[Open the app](https://ahmedelbedfy.github.io/sahifa/) · [Download](https://github.com/AhmedElbedfy/sahifa/releases/latest) · [Code](https://github.com/AhmedElbedfy/sahifa)
+
+</td>
+</tr>
+</table>
+
+---
+
 ## :bar_chart: GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmedElbedfy&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&rank_icon=github" alt="Ahmed's GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedElbedfy&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Ahmed's most used languages" />
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AhmedElbedfy&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=AhmedElbedfy&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 </div>
 
@@ -90,7 +124,6 @@ class NetworkSecurityEngineer:
 | Issuer | Certification | Status |
 |:------:|---------------|:------:|
 | ISC2 | Certified in Cybersecurity (CC) | ✅ |
-| Fortinet | Fortinet Certified Associate in Cybersecurity (FCA) | ✅ |
 | Fortinet | FortiGate 7.4 Operator | ✅ |
 | Google | IT Support Professional Certificate | ✅ |
 | Cisco | CCNA 200-301 | 📚 Studying |
@@ -136,7 +169,7 @@ class NetworkSecurityEngineer:
 
 ---
 
-## :rocket: Featured Projects
+## :open_file_folder: More Projects
 
 | Project | What it is | Links |
 |---------|------------|-------|
