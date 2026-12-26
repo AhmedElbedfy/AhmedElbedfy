@@ -110,7 +110,7 @@ class NetworkSecurityEngineer:
 
 **Networks built from scratch**
 - Designed a new office network end to end: VLANs, routing, firewall policies, wireless and site-to-site IPsec VPN
-- Moved branch Wi-Fi to WPA3 Enterprise with separate staff, device and guest networks
+- Rolling out WPA3 Enterprise on branch Wi-Fi with separate staff, device and guest networks
 
 **Automation for the team**
 - Built a FortiGate status app (JavaScript / Electron), a Branch Config Cloner and a Script Console
