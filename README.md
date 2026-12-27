@@ -27,12 +27,12 @@ I look after the firewalls, VPNs and Wi-Fi of a retail network in two countries.
 
 <a href="https://ahmedelbedfy.github.io/sahifa/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sahifa-dark.png">
-    <img src="./assets/sahifa-light.png" width="100%" alt="Sahifa: photos in, one PDF out. The app with six pictures added, the page settings and a live preview.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dabbasa-dark.png">
+    <img src="./assets/dabbasa-light.png" width="100%" alt="Dabbasa: staple your photos into one PDF. The app with four pictures added, four starting points and a preview of the pages.">
   </picture>
 </a>
 
-**Sahifa** turns photos and scans into one PDF on your own device. Your images are never uploaded. English and Arabic. TypeScript, GPL-3.0.<br>
+**Dabbasa** staples photos and scans into one PDF on your own device. It can whiten the paper and remove shadows, and your images are never uploaded. English and Arabic. TypeScript, GPL-3.0.<br>
 [Open the app](https://ahmedelbedfy.github.io/sahifa/) · [Download](https://github.com/AhmedElbedfy/sahifa/releases/latest) · [Code](https://github.com/AhmedElbedfy/sahifa)
 
 ## Problems I solved
