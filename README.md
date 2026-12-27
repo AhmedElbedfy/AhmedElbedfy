@@ -25,7 +25,7 @@ I look after the firewalls, VPNs and Wi-Fi of a retail network in two countries.
 **Fanar** watches a network from a map you draw. It shows what is down and what is cut off behind it, then alerts you. Go, GPL-3.0.<br>
 [Docs](https://ahmedelbedfy.github.io/fanar/) · [Download](https://github.com/AhmedElbedfy/fanar/releases/latest) · [Code](https://github.com/AhmedElbedfy/fanar)
 
-<a href="https://ahmedelbedfy.github.io/sahifa/">
+<a href="https://ahmedelbedfy.github.io/dabbasa/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dabbasa-dark.png">
     <img src="./assets/dabbasa-light.png" width="100%" alt="Dabbasa: staple your photos into one PDF. The app with four pictures added, four starting points and a preview of the pages.">
@@ -33,7 +33,7 @@ I look after the firewalls, VPNs and Wi-Fi of a retail network in two countries.
 </a>
 
 **Dabbasa** staples photos and scans into one PDF on your own device. It can whiten the paper and remove shadows, and your images are never uploaded. English and Arabic. TypeScript, GPL-3.0.<br>
-[Open the app](https://ahmedelbedfy.github.io/sahifa/) · [Download](https://github.com/AhmedElbedfy/sahifa/releases/latest) · [Code](https://github.com/AhmedElbedfy/sahifa)
+[Open the app](https://ahmedelbedfy.github.io/dabbasa/) · [Download](https://github.com/AhmedElbedfy/dabbasa/releases) · [Code](https://github.com/AhmedElbedfy/dabbasa)
 
 ## Problems I solved
 
