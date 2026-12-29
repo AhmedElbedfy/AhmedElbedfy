@@ -25,6 +25,16 @@ I look after the firewalls, VPNs and Wi-Fi of a retail network in two countries.
 **Fanar** watches a network from a map you draw. It shows what is down and what is cut off behind it, then alerts you. Go, GPL-3.0.<br>
 [Docs](https://ahmedelbedfy.github.io/fanar/) · [Download](https://github.com/AhmedElbedfy/fanar/releases/latest) · [Code](https://github.com/AhmedElbedfy/fanar)
 
+<a href="https://ahmedelbedfy.github.io/me/pages/apps.html#najm">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/najm-dark.png">
+    <img src="./assets/najm-light.png" width="100%" alt="Najm: your notes, your PC. A sample note open, with the Markdown text on the left and the finished page on the right.">
+  </picture>
+</a>
+
+**Najm** opens any Markdown file as a clean page, and lets you write with that page beside you. It never goes online, and it can lock private notes with a password. For Windows. Go, GPL-3.0.<br>
+[Guide](https://github.com/AhmedElbedfy/najm-md#readme) · [Download](https://github.com/AhmedElbedfy/najm-md/releases/latest) · [Code](https://github.com/AhmedElbedfy/najm-md)
+
 <a href="https://ahmedelbedfy.github.io/dabbasa/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dabbasa-dark.png">
@@ -34,6 +44,8 @@ I look after the firewalls, VPNs and Wi-Fi of a retail network in two countries.
 
 **Dabbasa** staples photos and scans into one PDF on your own device. It can whiten the paper and remove shadows, and your images are never uploaded. English and Arabic. TypeScript, GPL-3.0.<br>
 [Open the app](https://ahmedelbedfy.github.io/dabbasa/) · [Download](https://github.com/AhmedElbedfy/dabbasa/releases) · [Code](https://github.com/AhmedElbedfy/dabbasa)
+
+If one of them helps you, a star on [Fanar](https://github.com/AhmedElbedfy/fanar) or [Najm](https://github.com/AhmedElbedfy/najm-md) helps more people find it. ⭐
 
 ## Problems I solved
 
